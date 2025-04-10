@@ -35,7 +35,7 @@ Welcome to the CS690-FinalProject wiki!
 
 
 
-### Business Requirement:
+### Business Requirement
 We create a desktop productivity software that helps organize tasks, prioritize actions, and track progress.
 
 ### Use Cases
