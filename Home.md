@@ -5,7 +5,7 @@ Welcome to the CS690-FinalProject wiki!
 * Morning
   * Alex starts the day late after hitting snooze a few too many times. The coffee machine isn’t working, so it’s a rushed start with a quick granola bar and a glance at the clock. There’s a team report due today, groceries to pick up, a weekend project that needs attention, and a phone call Alex promised Mom last week.
 
-  *With no time to write anything down, Alex grabs a sticky note from the desk and scrawls, “Report, groceries, call, project.” It feels like a good enough plan for now.
+  * With no time to write anything down, Alex grabs a sticky note from the desk and scrawls, “Report, groceries, call, project.” It feels like a good enough plan for now.
 
  
 * Mid-Morning
