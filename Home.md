@@ -55,6 +55,11 @@ We create a desktop productivity software that helps organize tasks, prioritize 
   * [FR6: The system sends a reminder of the user’s to-do list in the morning. ](https://github.com/Hadleymicah/CS690-FinalProject/issues/17)
   * [NFR4: The software is easy to learn and usable with minimal instructions](https://github.com/Hadleymicah/CS690-FinalProject/issues/20)
 
+* UC4: Delete a Task
+  * [FR7: Permanent task removal capability.](https://github.com/Hadleymicah/CS690-FinalProject/issues/22)
+  * [FR8: Task property modification support.](https://github.com/Hadleymicah/CS690-FinalProject/issues/23)
+  * [NFR5: Confirmation prompts for irreversible actions.](https://github.com/Hadleymicah/CS690-FinalProject/issues/24)
+
 ### Constraints
  * Use of dotnet version 8
  * User interface produced as a console project
