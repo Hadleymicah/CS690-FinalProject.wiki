@@ -52,6 +52,7 @@ We create a desktop productivity software that helps organize tasks, prioritize 
 
 * UC3: End of Day Summary
   * [FR5: The system provides an end-of-day summary of completed and pending tasks.](https://github.com/Hadleymicah/CS690-FinalProject/issues/16)
+  * [NFR3: The system stores all tasks persistently between sessions.](https://github.com/Hadleymicah/CS690-FinalProject/issues/21)
   * [NFR4: The software is easy to learn and usable with minimal instructions](https://github.com/Hadleymicah/CS690-FinalProject/issues/20)
 
 * UC4: Edit and Delete a Task
