@@ -1,1 +1,1 @@
-![Class Diagram-v2](https://github.com/user-attachments/assets/367032b6-8a7b-491f-97d3-2b109b1ccaff)
+![Screenshot 2025-04-20 184739](https://github.com/user-attachments/assets/6d9d6511-89ef-499f-903f-feaf21c5e4d2)
