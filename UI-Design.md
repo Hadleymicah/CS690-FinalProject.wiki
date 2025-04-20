@@ -55,7 +55,7 @@
 
 
 <pre>ID | Title                  | Priority | Important | Due Date   | Status
----+------------------------+----------+-----------+------------+----------
+===|========================|==========+===========|============|==========
 1  | Complete project report| High     | Yes       | 04/16/2025 | Pending
 2  | Buy groceries          | Medium   | No        | -          | Completed</pre>
 
@@ -122,45 +122,8 @@
 
 ---
 
-## Configure Reminders (Loop)
-
-1. Display **"Reminder Settings"** header
-2. Show current settings:
-   - Reminders enabled: _[Yes/No]_  
-   - Reminder time: _[time]_
-3. Options:
-   - [1] Toggle reminders On/Off  
-   - [2] Set reminder time  
-   - [3] Return to Main Menu
-4. After changing settings:
-   - Confirm changes and display updated settings
-
----
-
-## Reminder Notification
-
-1. Display bordered notification:
-
-
-
-<pre>╔════════════════════════════════════════╗
-║           MORNING REMINDER             ║
-╠════════════════════════════════════════╣
-║ You have X pending tasks today:        ║
-║ • [High priority task 1]               ║
-║ • [High priority task 2]               ║
-║                                        ║
-║ See dashboard for complete task list   ║
-╚════════════════════════════════════════╝</pre>
-
-2. Options:
-   - [1] View Dashboard  
-   - [2] Dismiss
-
----
-
 ## Exit Application
 
-1. Display farewell message:
-   - "Thank you for using TaskTracker. Your tasks have been saved."  
-   - "Have a productive day!"
+1. Display exit message:
+   - Your tasks have been saved."  
+
