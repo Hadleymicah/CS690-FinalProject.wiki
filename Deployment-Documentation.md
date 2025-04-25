@@ -17,4 +17,4 @@ This document explains how to download and deploy the TaskTracker console applic
 - Open a terminal.
 - Navigate to the extracted directory.
 - Run the following command in the terminal.
-  - ``dotnet BusShuttle.dll``
+  - ``dotnet TaskTracker.dll``
