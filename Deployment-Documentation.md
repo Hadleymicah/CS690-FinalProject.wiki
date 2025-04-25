@@ -7,7 +7,7 @@ This document explains how to download and deploy the TaskTracker console applic
 ### Download and Run the Pre-built Application
 
 - Go to the latest release, and download the TaskTracker application from the official download page.
-  - https://github.com/Hadleymicah/CS690-FinalProject/releases/tag/v1.0.0
+  - https://github.com/Hadleymicah/CS690-FinalProject/releases/tag/v2.0.0
 - Extract the downloaded ZIP file executable to a directory of your choice.
   - `TaskTrackerProject.zip`
 - Unzip it locally.
